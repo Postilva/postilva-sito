@@ -591,3 +591,10 @@ a.riq:hover { background: var(--surface-2); }
 .fascia.testa.blu .testa-pagina { padding-block: 14px 0; }
 .fascia.testa.blu .briciole { background: rgba(11, 11, 12, 0.35); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16); }
 .fascia.testa.blu .lead { color: var(--ink-2); }
+
+/* Cambio lingua: globo e nome dell'altra lingua dopo il bottone rosso; su telefono solo il globo (proposta B, 23/12/2026) */
+.topbar nav a.lingua { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; margin-left: 4px; color: var(--ink); }
+.topbar nav a.lingua:hover span { text-decoration: underline; text-underline-offset: 4px; }
+.lingua svg { width: 19px; height: 19px; flex: none; }
+@media (max-width: 760px) { .topbar nav a.lingua { min-width: 44px; padding: 0; margin-left: 2px; } .lingua span { display: none; } .hmenu { margin-left: 0; } }
+.pj-riga small { display: block; margin-top: 5px; font: inherit; opacity: 0.8; }
